@@ -1,0 +1,12 @@
+.DS_Store
+/parent
+/child
+*.o
+
+output/
+.DS_Store
+parent
+child
+*.o
+
+/LR_1_Usefull/
