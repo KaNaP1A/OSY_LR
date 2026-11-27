@@ -1,0 +1,8 @@
+server
+client
+*.o
+*.out
+*.dSYM/
+result.txt
+screen.txt
+.DS_Store
