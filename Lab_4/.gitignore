@@ -1,0 +1,7 @@
+main1
+main2
+*.dylib
+*.o
+result1.txt
+result2.txt
+.DS_Store
